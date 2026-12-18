@@ -2,6 +2,7 @@ package dev.jetclient.module.impl;
 
 import dev.jetclient.input.InputTracker;
 import dev.jetclient.module.*;
+import dev.jetclient.module.Module;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.util.InputUtil;

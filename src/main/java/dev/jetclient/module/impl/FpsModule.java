@@ -1,15 +1,12 @@
 package dev.jetclient.module.impl;
 
-import dev.jetclient.module.*;
+import dev.jetclient.module.Hud;
+import dev.jetclient.module.Module;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 
+/** Tidak dipakai lagi (diganti LabelModule). Dibiarkan agar upload ulang tidak meninggalkan file lama yang rusak. */
 public class FpsModule extends Module {
-    private int last = -1; private String text = "";
-    public FpsModule() { super("fps", "FPS Counter", "Tampilkan FPS", "Utility", true); }
-    @Override public void render(DrawContext ctx, MinecraftClient mc) {
-        int fps = mc.getCurrentFps();
-        if (fps != last) { last = fps; text = fps + " FPS"; } // string hanya dibuat ulang jika berubah
-        Hud.label(ctx, mc, text, 6, 6);
-    }
+    public FpsModule() { super("fps_old", "FPS (lama)", "tidak dipakai", "Utility", false); }
+    @Override public void render(DrawContext ctx, MinecraftClient mc) { Hud.label(ctx, mc, mc.getCurrentFps() + " FPS", 6, 6); }
 }
