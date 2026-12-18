@@ -6,6 +6,7 @@
   "description": "Client PvP, survival, dan roleplay yang ringan. Hanya menampilkan informasi (tanpa cheat).",
   "authors": ["Jet"],
   "environment": "client",
+  "mixins": ["jetclient.mixins.json"],
   "entrypoints": { "client": ["dev.jetclient.JetClient"] },
   "depends": {
     "fabricloader": ">=0.16.0",

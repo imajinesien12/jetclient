@@ -1,1 +1,11 @@
-{ "key.jetclient.menu": "Buka Menu Jet Client", "category.jetclient": "Jet Client" }
+{
+  "key.jetclient.menu": "Buka Menu Jet Client",
+  "key.jetclient.menu2": "Buka Menu Jet Client (alternatif)",
+  "key.jetclient.zoom": "Zoom",
+  "key.jetclient.waypoint": "Set Waypoint di posisi ini",
+  "key.jetclient.emote1": "Emote 1 (melambai)",
+  "key.jetclient.emote2": "Emote 2 (menari)",
+  "key.jetclient.emote3": "Emote 3 (tertawa)",
+  "key.jetclient.emote4": "Emote 4 (terima kasih)",
+  "category.jetclient": "Jet Client"
+}

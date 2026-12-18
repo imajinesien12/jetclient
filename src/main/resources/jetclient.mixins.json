@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.jetclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PopMixin", "ChatStampMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
